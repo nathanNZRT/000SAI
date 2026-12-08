@@ -2,11 +2,16 @@
 
 Structure AI is an Environment - a structure methodology for AI agents, includes the **Crowned Model** and **Framework AI (FAI)**. This repository is an [Obsidian](https://obsidian.md) vault that defines the reference-code taxonomy and folder structure from which the operational vault is derived.
 
+**GHB page:** [nzrtnetwork.github.io/000SAI](https://nzrtnetwork.github.io/000SAI/)
+
 ![SAI](SAI-IMG.png)
 
 ## Crowned Model
 
-![Crowned Model](CDM-IMG.png)
+<table>
+<tr>
+<td width="50%"><img src="CDM-IMG.png" alt="Crowned Model" width="400"></td>
+<td>
 
 | #   | Code | Label        |     |
 | --- | ---- | ------------ | --- |
@@ -18,15 +23,26 @@ Structure AI is an Environment - a structure methodology for AI agents, includes
 | 6   | EXT  | External     | —   |
 | 7   | DOL  | Dolibarr     | APP |
 
+</td>
+</tr>
+</table>
+
 ## Triad
 
-![Triad](TRI-IMG.png)
+<table>
+<tr>
+<td width="50%"><img src="TRI-IMG.png" alt="Triad" width="400"></td>
+<td>
 
 | Code | Label        | Root         |
 |------|--------------|--------------|
 | CBR  | Chamber      | `C:\CBR-SAI` |
 | VLT  | Vault        | `C:\VLT-SAI` |
 | RPO  | Repositories | `C:\RPO-SAI` |
+
+</td>
+</tr>
+</table>
 
 ## Structure
 
@@ -67,7 +83,6 @@ Structure AI is an Environment - a structure methodology for AI agents, includes
 | Field       | Pattern                                                                                        | Example                                       |
 | ----------- | ---------------------------------------------------------------------------------------------- | --------------------------------------------- |
 | Folder      | `XXX`                                                                                          | `DOL`                                         |
-| SMY file    | one `xxx.md` per level                                                                         | `win.md` under `WIN`                          |
 | Code chain  | `apc-aoc-otc` = App Code · App Object Code · Object Type Code                                  | `DOL-TIC-RPT` = Dolibarr · Ticket · Reporting |
 | Frontmatter | `rfc` · `apc` · `aoc` · `otc` = Reference Code · App Code · App Object Code · Object Type Code | FCS (FAI Code Set)                            |
 
